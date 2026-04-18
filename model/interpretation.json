@@ -1,0 +1,96 @@
+{
+  "random_forest_top_features": [
+    {
+      "feature": "area_worst",
+      "importance": 0.13555836370425067
+    },
+    {
+      "feature": "perimeter_worst",
+      "importance": 0.13549708203160038
+    },
+    {
+      "feature": "concave points_mean",
+      "importance": 0.10755550710689021
+    },
+    {
+      "feature": "concave points_worst",
+      "importance": 0.09202565877379
+    },
+    {
+      "feature": "radius_worst",
+      "importance": 0.07767931186669098
+    },
+    {
+      "feature": "radius_mean",
+      "importance": 0.054329919845771915
+    },
+    {
+      "feature": "concavity_mean",
+      "importance": 0.05263438584544192
+    },
+    {
+      "feature": "perimeter_mean",
+      "importance": 0.049988733010663325
+    },
+    {
+      "feature": "area_mean",
+      "importance": 0.0401897518464569
+    },
+    {
+      "feature": "concavity_worst",
+      "importance": 0.0364313902406594
+    }
+  ],
+  "logistic_top_coefficients": [
+    {
+      "feature": "texture_worst",
+      "coefficient": 1.3739994074196389,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "radius_se",
+      "coefficient": 1.2143195621246534,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "symmetry_worst",
+      "coefficient": 1.0772036139121686,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "area_se",
+      "coefficient": 0.941225028932107,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "compactness_se",
+      "coefficient": -0.9138683633180162,
+      "direction": "Benign more likely"
+    },
+    {
+      "feature": "area_worst",
+      "coefficient": 0.9088593784724308,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "concave points_mean",
+      "coefficient": 0.8590291396370027,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "radius_worst",
+      "coefficient": 0.844972966904092,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "concavity_worst",
+      "coefficient": 0.8310255740614889,
+      "direction": "Malignant more likely"
+    },
+    {
+      "feature": "concavity_mean",
+      "coefficient": 0.822358775259979,
+      "direction": "Malignant more likely"
+    }
+  ]
+}
